@@ -179,7 +179,8 @@ Found by an adversarial review before the first release; each item has a regress
 - `est_tokens` is a characters-divided-by-4 estimate.
 - `tune` (usage-driven suggestions) is planned for v0.2 and is not implemented.
 
-[Unreleased]: https://github.com/JAlvarado-exe/skills-orchestrator/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/JAlvarado-exe/skills-orchestrator/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/JAlvarado-exe/skills-orchestrator/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/JAlvarado-exe/skills-orchestrator/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/JAlvarado-exe/skills-orchestrator/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/JAlvarado-exe/skills-orchestrator/compare/v0.1.0...v0.1.1
